@@ -1,0 +1,4 @@
+{
+  "USAGE": "在此处手动设置项目名称。Key 为 gizmo_id，Value 为自定义项目名称。",
+  "EXAMPLE": { "g-p-xxxxxxxxxxxxxxxx": "我的项目名称" }
+}

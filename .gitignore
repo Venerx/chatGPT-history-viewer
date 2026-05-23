@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local build artifacts
+history.db
+
+# User-provided export assets (privacy-sensitive)
+source/conversations.json
+source/file*
+source/user-*/
+source/dalle-generations/
+source/chat.html
+source/message_feedback.json
+source/shared_conversations.json
+source/user.json
+source/user_settings.json
+
+# OS junk
+.DS_Store
+Thumbs.db
